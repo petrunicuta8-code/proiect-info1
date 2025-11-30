@@ -1,0 +1,74 @@
+/* FUNDAL */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141E30, #243B55);
+    color: white;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(4px);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+/* NAVIGATIE */
+nav {
+    text-align: center;
+    padding: 15px;
+    background: rgba(255,255,255,0.08);
+}
+
+nav a {
+    color: #ffdd57;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    background: rgba(255,255,255,0.05);
+    padding: 25px;
+    border-radius: 10px;
+    backdrop-filter: blur(3px);
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* LISTE */
+ul {
+    padding-left: 20px;
+}
+
+/* BUTON */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: #ffdd57;
+    color: black;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: white;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    background: rgba(0,0,0,0.2);
+}
